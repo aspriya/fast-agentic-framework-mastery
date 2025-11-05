@@ -1,0 +1,8 @@
+# any .env files in any directory
+**/.env
+.env.*
+
+# any virtual environment directories
+venv/
+**/venv/
+
